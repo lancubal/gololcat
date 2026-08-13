@@ -14,5 +14,6 @@ func main() {
 		phrases = append(phrases, faker.Hacker().Phrases()...)
 	}
 
-	fmt.Println(strings.Join(phrases[:], "; "))
+	output := strings.Join(phrases[:], "; ")
+	fmt.Printf("\033[38;2;255;215;0m%s\033[0m\n", output)
 }
